@@ -1,0 +1,1 @@
+import{j as s}from"./index-9mXKd1NM.js";import{c as o}from"./utils-BtzHSZp5.js";const l=({className:e,children:r,...t})=>s.jsx("select",{className:o("w-full rounded-2xl border border-slate-300 bg-white/90 px-4 py-2.5 text-sm text-slate-900 outline-none ring-brand-primary/20 focus:ring-4",e),...t,children:r});export{l as S};

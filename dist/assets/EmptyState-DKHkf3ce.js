@@ -1,0 +1,1 @@
+import{j as t}from"./index-9mXKd1NM.js";const r=({title:e,description:s})=>t.jsxs("div",{className:"surface-card p-6 text-center",children:[t.jsx("h3",{className:"text-base font-semibold",children:e}),t.jsx("p",{className:"mt-1 text-sm text-slate-500",children:s})]});export{r as E};

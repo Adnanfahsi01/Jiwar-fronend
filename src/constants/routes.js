@@ -1,0 +1,23 @@
+export const ROUTES = {
+  root: "/",
+  login: "/login",
+  signup: "/signup",
+  forgotPassword: "/forgot-password",
+  resetPassword: "/reset-password",
+  appHome: "/app/home",
+  shopDetails: "/app/shops/:shopId",
+  booking: "/app/booking/:shopId",
+  reservations: "/app/reservations",
+  favorites: "/app/favorites",
+  notifications: "/app/notifications",
+  profile: "/app/profile",
+  settings: "/app/settings",
+  commerceCreateShop: "/commerce/create-shop",
+  commerceShop: "/commerce/shops/:shopId",
+  commerceMembers: "/commerce/shops/:shopId/members",
+  commerceReservations: "/commerce/shops/:shopId/reservations",
+  commerceStaff: "/commerce/shops/:shopId/staff",
+  staffAgenda: "/staff/agenda",
+  staffProfile: "/staff/profile",
+  staffAvailability: "/staff/availability"
+};

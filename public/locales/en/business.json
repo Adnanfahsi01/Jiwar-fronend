@@ -1,0 +1,13 @@
+{
+  "discover": "Discover",
+  "shopDetails": "Shop details",
+  "reserveNow": "Reserve now",
+  "fallbackCategory": "Local service",
+  "noDescription": "No description provided yet.",
+  "addressUnavailable": "Address unavailable",
+  "createShop": "Create a shop",
+  "shopName": "Shop name",
+  "category": "Category",
+  "description": "Description",
+  "createShopAction": "Create shop"
+}

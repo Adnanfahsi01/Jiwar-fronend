@@ -1,0 +1,1 @@
+import{a as t}from"./axios-DUet_Am9.js";const a={signup:o=>t.post("/auth/signup",o),login:o=>t.post("/auth/login",o),logout:()=>t.post("/auth/logout"),forgotPassword:o=>t.post("/auth/forgot-password",o),resetPassword:o=>t.post("/auth/reset-password",o),me:()=>t.get("/auth/me")};export{a};

@@ -1,0 +1,45 @@
+{
+  "appName": "جوار",
+  "actions": {
+    "search": "بحث",
+    "save": "حفظ",
+    "cancel": "الغاء",
+    "confirm": "تاكيد",
+    "close": "اغلاق",
+    "logout": "تسجيل الخروج",
+    "reserve": "احجز الان",
+    "viewDetails": "عرض التفاصيل",
+    "retry": "اعادة المحاولة"
+  },
+  "navigation": {
+    "home": "استكشاف",
+    "reservations": "الحجوزات",
+    "favorites": "المفضلة",
+    "notifications": "الاشعارات",
+    "profile": "الملف الشخصي",
+    "settings": "الاعدادات"
+  },
+  "filters": {
+    "nearby": "قريب",
+    "bestRating": "الاعلى تقييما",
+    "mostPopular": "الاكثر شعبية"
+  },
+  "theme": {
+    "light": "فاتح",
+    "dark": "داكن",
+    "system": "النظام"
+  },
+  "languages": {
+    "en": "الانجليزية",
+    "fr": "الفرنسية",
+    "ar": "العربية"
+  },
+  "states": {
+    "loading": "جاري التحميل...",
+    "empty": "لا توجد بيانات",
+    "error": "حدث خطا ما"
+  },
+  "units": {
+    "km": "كم"
+  }
+}

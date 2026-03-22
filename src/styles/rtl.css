@@ -1,0 +1,7 @@
+[dir="rtl"] body {
+  font-family: "Outfit", "Tahoma", sans-serif;
+}
+
+[dir="rtl"] .rtl-flip {
+  transform: scaleX(-1);
+}

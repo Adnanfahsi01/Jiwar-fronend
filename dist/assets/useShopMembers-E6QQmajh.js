@@ -1,0 +1,1 @@
+import{u as s}from"./useQuery-T4PnWNu3.js";import{b as a}from"./businessApi-CzkDuJYH.js";const u=e=>s({queryKey:["business","staff",e],queryFn:async()=>(await a.getStaff(e)).data,enabled:!!e});export{u};

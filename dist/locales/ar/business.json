@@ -1,0 +1,13 @@
+{
+  "discover": "استكشاف",
+  "shopDetails": "تفاصيل المتجر",
+  "reserveNow": "احجز الان",
+  "fallbackCategory": "خدمة محلية",
+  "noDescription": "لا يوجد وصف حاليا.",
+  "addressUnavailable": "العنوان غير متوفر",
+  "createShop": "انشاء متجر",
+  "shopName": "اسم المتجر",
+  "category": "الفئة",
+  "description": "الوصف",
+  "createShopAction": "انشاء"
+}

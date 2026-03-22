@@ -1,0 +1,45 @@
+{
+  "appName": "JIWAR",
+  "actions": {
+    "search": "Search",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "close": "Close",
+    "logout": "Logout",
+    "reserve": "Reserve now",
+    "viewDetails": "View details",
+    "retry": "Retry"
+  },
+  "navigation": {
+    "home": "Discover",
+    "reservations": "Reservations",
+    "favorites": "Favorites",
+    "notifications": "Notifications",
+    "profile": "Profile",
+    "settings": "Settings"
+  },
+  "filters": {
+    "nearby": "Nearby",
+    "bestRating": "Best rating",
+    "mostPopular": "Most popular"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "languages": {
+    "en": "English",
+    "fr": "French",
+    "ar": "Arabic"
+  },
+  "states": {
+    "loading": "Loading...",
+    "empty": "No data yet",
+    "error": "Something went wrong"
+  },
+  "units": {
+    "km": "km"
+  }
+}

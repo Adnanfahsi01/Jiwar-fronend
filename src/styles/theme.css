@@ -1,0 +1,27 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Outfit:wght@400;600;700&display=swap");
+
+:root {
+  --bg-app: #f8fbff;
+  --bg-card: #ffffff;
+  --text-primary: #0a1a2f;
+  --text-muted: #4c5b72;
+  --border-soft: #dfe9f8;
+  --accent: #007bff;
+  --accent-2: #ffd700;
+}
+
+[data-theme="dark"] {
+  --bg-app: #071220;
+  --bg-card: #0f223d;
+  --text-primary: #f4f8ff;
+  --text-muted: #b3c0d3;
+  --border-soft: #223a5c;
+  --accent: #3a9cff;
+  --accent-2: #ffd700;
+}
+
+.surface-card {
+  @apply rounded-3xl border shadow-card backdrop-blur;
+  border-color: var(--border-soft);
+  background-color: var(--bg-card);
+}

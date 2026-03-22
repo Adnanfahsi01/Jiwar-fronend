@@ -1,0 +1,13 @@
+{
+  "profile": "Profil",
+  "favorites": "Favoris",
+  "settings": "Parametres",
+  "profileSubtitle": "Gerez vos informations personnelles",
+  "phone": "Telephone",
+  "saveProfile": "Enregistrer le profil",
+  "theme": "Theme",
+  "language": "Langue",
+  "version": "Version {{value}}",
+  "noFavorites": "Aucun favori",
+  "noFavoritesDesc": "Enregistrez des commerces pour les retrouver rapidement."
+}

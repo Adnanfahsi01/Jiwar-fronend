@@ -1,0 +1,13 @@
+{
+  "profile": "Profile",
+  "favorites": "Favorites",
+  "settings": "Settings",
+  "profileSubtitle": "Manage your personal data",
+  "phone": "Phone",
+  "saveProfile": "Save profile",
+  "theme": "Theme",
+  "language": "Language",
+  "version": "Version {{value}}",
+  "noFavorites": "No favorites yet",
+  "noFavoritesDesc": "Save shops to access them quickly."
+}

@@ -1,0 +1,14 @@
+{
+  "booking": "Reservation",
+  "myReservations": "Mes reservations",
+  "bookAppointment": "Prendre un rendez-vous",
+  "bookingSubtitle": "Choisissez l'horaire, le type d'attribution et confirmez.",
+  "assignmentRandom": "Aleatoire",
+  "assignmentSpecific": "Personnel specifique",
+  "selectStaff": "Choisir un membre",
+  "selectTime": "Choisir l'heure",
+  "optionalNotes": "Notes optionnelles",
+  "confirmReservation": "Confirmer la reservation",
+  "noReservations": "Aucune reservation",
+  "noReservationsDesc": "Vos reservations apparaitront ici."
+}

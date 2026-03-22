@@ -1,0 +1,1 @@
+import{r as s,j as a}from"./index-9mXKd1NM.js";import{c as o}from"./utils-BtzHSZp5.js";const n=s.forwardRef(({className:r,...t},e)=>a.jsx("input",{ref:e,className:o("w-full rounded-2xl border border-slate-300 bg-white/90 px-4 py-2.5 text-sm text-slate-900 outline-none ring-brand-primary/20 placeholder:text-slate-500 focus:ring-4",r),...t}));n.displayName="Input";export{n as I};

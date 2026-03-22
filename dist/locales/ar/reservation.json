@@ -1,0 +1,14 @@
+{
+  "booking": "الحجز",
+  "myReservations": "حجوزاتي",
+  "bookAppointment": "احجز موعدا",
+  "bookingSubtitle": "اختر الوقت ونوع التعيين ثم اكد الحجز.",
+  "assignmentRandom": "عشوائي",
+  "assignmentSpecific": "موظف محدد",
+  "selectStaff": "اختر الموظف",
+  "selectTime": "اختر الوقت",
+  "optionalNotes": "ملاحظات اختيارية",
+  "confirmReservation": "تاكيد الحجز",
+  "noReservations": "لا توجد حجوزات",
+  "noReservationsDesc": "ستظهر حجوزاتك هنا."
+}

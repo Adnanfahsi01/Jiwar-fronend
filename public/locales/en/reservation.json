@@ -1,0 +1,14 @@
+{
+  "booking": "Booking",
+  "myReservations": "My reservations",
+  "bookAppointment": "Book appointment",
+  "bookingSubtitle": "Choose time, assignment type, and confirm instantly.",
+  "assignmentRandom": "Random",
+  "assignmentSpecific": "Specific staff",
+  "selectStaff": "Select staff",
+  "selectTime": "Select time",
+  "optionalNotes": "Optional notes",
+  "confirmReservation": "Confirm reservation",
+  "noReservations": "No reservations",
+  "noReservationsDesc": "Your bookings will appear here."
+}

@@ -1,0 +1,1 @@
+import{a as s}from"./axios-DUet_Am9.js";const r={getMe:()=>s.get("/users/me"),updateMe:e=>s.patch("/users/me",e),switchMode:e=>s.patch("/users/me/mode",{mode:e}),getFavorites:()=>s.get("/users/me/favorites"),addFavorite:e=>s.post("/users/me/favorites",{shopId:e}),removeFavorite:e=>s.delete(`/users/me/favorites/${e}`)};export{r as u};

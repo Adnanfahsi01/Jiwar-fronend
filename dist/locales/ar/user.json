@@ -1,0 +1,13 @@
+{
+  "profile": "الملف الشخصي",
+  "favorites": "المفضلة",
+  "settings": "الاعدادات",
+  "profileSubtitle": "ادارة بياناتك الشخصية",
+  "phone": "الهاتف",
+  "saveProfile": "حفظ الملف",
+  "theme": "المظهر",
+  "language": "اللغة",
+  "version": "الاصدار {{value}}",
+  "noFavorites": "لا توجد مفضلات",
+  "noFavoritesDesc": "احفظ المتاجر للوصول السريع اليها."
+}

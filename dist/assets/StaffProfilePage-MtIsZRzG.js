@@ -1,0 +1,1 @@
+import{j as t}from"./index-9mXKd1NM.js";import{C as e}from"./Card-BaDZCAjC.js";import"./utils-BtzHSZp5.js";function l(){return t.jsxs(e,{children:[t.jsx("h2",{className:"text-xl font-bold",children:"Staff profile"}),t.jsx("p",{className:"mt-2 text-sm text-slate-500",children:"Manage skills, service tags, and profile details."})]})}export{l as default};
